@@ -467,6 +467,8 @@ const server = http.createServer((request, response) => {
   const staticFiles = {
     "/style.css": { file: "style.css", contentType: "text/css; charset=utf-8" },
     "/app.js": { file: "app.js", contentType: "text/javascript; charset=utf-8" },
+    "/logo.png": { file: "img/logo.png", contentType: "image/png; charset=utf-8" },
+
   }
 
   const staticFile = staticFiles[request.url];
