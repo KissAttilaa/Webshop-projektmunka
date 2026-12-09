@@ -273,72 +273,63 @@ ul { list-style: none; }
 
 .card {
   position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
   display: flex;
-  flex-direction: column;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
 }
-.card:hover {
-  transform: translateY(-8px);
-  border-color: rgba(139, 92, 246, .65);
-  box-shadow: 0 30px 60px -25px rgba(99, 102, 241, .6);
+
+.card .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
 }
-.card-img {
-  position: relative;
-  height: 210px;
+
+.card .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card:active {
+  transform: scale(0.98);
+}
+
+.card:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image {
+  background: rgb(241, 241, 241);
+  width: 100%;
+  height: 100%;
   display: grid;
   place-items: center;
-  font-size: 5rem;
-  overflow: hidden;
 }
-.card-img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 30% 20%, rgba(255,255,255,.25), transparent 55%);
-}
-.card-img span { position: relative; z-index: 1; transition: transform .4s ease; filter: drop-shadow(0 12px 20px rgba(0,0,0,.35)); }
-.card:hover .card-img span { transform: scale(1.18) rotate(-6deg); }
-
-.g1 { background: linear-gradient(135deg, #38bdf8, #6366f1); }
-.g2 { background: linear-gradient(135deg, #6366f1, #a855f7); }
-.g3 { background: linear-gradient(135deg, #a855f7, #ec4899); }
-.g4 { background: linear-gradient(135deg, #0ea5e9, #8b5cf6); }
-.g5 { background: linear-gradient(135deg, #4f46e5, #22d3ee); }
-.g6 { background: linear-gradient(135deg, #7c3aed, #38bdf8); }
-.g7 { background: linear-gradient(135deg, #c084fc, #6366f1); }
-.g8 { background: linear-gradient(135deg, #2563eb, #a855f7); }
-
-.badge {
-  position: absolute;
-  top: 14px; left: 14px;
-  z-index: 2;
-  padding: .3rem .8rem;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  border-radius: 999px;
-  background: rgba(13, 11, 36, .75);
-  backdrop-filter: blur(6px);
-  border: 1px solid var(--border);
-}
-.card-body {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: 1.4rem 1.5rem 1.6rem;
-}
-.card-cat { font-size: .75rem; color: var(--blue); text-transform: uppercase; letter-spacing: .1em; margin-bottom: .3rem; }
-.card-body h3 { font-size: 1.15rem; margin-bottom: .4rem; }
-.card-body p { color: var(--muted); font-size: .9rem; margin-bottom: 1.2rem; flex: 1; }
-.card-foot { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
-.price { font-size: 1.3rem; font-weight: 700; }
-.price small { font-size: .8rem; color: var(--muted); font-weight: 400; text-decoration: line-through; margin-left: .4rem; }
-.btn-sm { padding: .55rem 1.1rem; font-size: .85rem; }
 
 /* ---------- CTA sáv ---------- */
 .cta-band {
