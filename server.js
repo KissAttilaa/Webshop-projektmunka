@@ -188,6 +188,8 @@ const server = http.createServer((request, response) => {
     "/kapcsolat.html": { file: "kapcsolat.html", contentType: "text/html; charset=utf-8" },
     "/termekek.html": { file: "termekek.html", contentType: "text/html; charset=utf-8" },
     "/logo.png": { file: "img/logo.png", contentType: "image/png; charset=utf-8" },
+    "/index.html": { file: "index.html", contentType: "text/html; charset=utf-8" },
+
 
   }
 
