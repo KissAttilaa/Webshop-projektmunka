@@ -21,6 +21,8 @@ const sortElement = document.querySelector("#sort-select");
 
 let products = []
 
+
+
 async function loadproducts() {
     const response = await fetch("/api/products");
     products = await response.json();
@@ -44,7 +46,7 @@ function renderCards(categorie = 'all', searchFilter = "none") {
         <div class="recipe-card">
             <h1 class="fw-bold">${i.brand}</h1>
             <div class="card-body">
-                <h5 class="card-title ">${i.name}k</h5>
+                <h5 class="card-title ">${i.name}</h5>
                 <p class="card-text">Kategória: ${i.category}</p>
                  <p class="card-unit">Ár: ${i.price_huf}</p>
                 <p class="card-sb">Méretek: ${i.sizes}</p>
@@ -60,3 +62,9 @@ function renderCards(categorie = 'all', searchFilter = "none") {
 }
 
 loadproducts();
+
+//<div class="card">
+//<div class="image"><span class="text">This is a chair.</span></div>
+//  <span class="title">Cool Chair</span>
+//  <span class="price">$100</span>
+// </div>
