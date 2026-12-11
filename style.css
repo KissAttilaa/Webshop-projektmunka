@@ -898,8 +898,6 @@ ul { list-style: none; }
   
 }
 
-<<<<<<< HEAD
-=======
 .controls {
   display: grid;
   grid-template-columns: minmax(180px, 1.5fr) minmax(155px, 1fr) minmax(180px, 1fr);
@@ -915,4 +913,3 @@ label { display: grid; gap: 7px; color: var(--muted); font-size: 0.76rem; font-w
 input, select, button { min-height: 42px; padding: 9px 12px; font: inherit; }
 input, select { color: var(--ink); background: #f8f6ef; border: 1px solid var(--line); border-radius: 2px; }
 input:focus, select:focus { outline: 2px solid var(--yellow); outline-offset: 1px; }
->>>>>>> 116f391067d5580b756f309f37035da9b7f90158

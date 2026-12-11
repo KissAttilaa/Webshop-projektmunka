@@ -76,32 +76,6 @@ function orderCards(sort = 'name-asc') {
         });
     }
 
-<<<<<<< HEAD
-//<div class="card">
-//<div class="image"><span class="text">This is a chair.</span></div>
-//  <span class="title">Cool Chair</span>
-//  <span class="price">$100</span>
-// </div>
-
-//     <div class"features">
-    //     <div class="products-list card">
-    //     <div class="products-card">
-    //         <h1 class="fw-bold">${i.brand}</h1>
-    //         <div class="card-body">
-    //         <img src=${i.photo} class=""></img>
-    //             <h5 class="card-title ">${i.name}</h5>
-    //             <p class="card-text">Kategória: ${i.category}</p>
-    //              <p class="card-unit">Ár: ${i.price_huf}</p>
-    //             <p class="card-sb">Méretek: ${i.sizes}</p>
-    //             <p class="card-sb">Színek: ${i.color} </p>
-    //             <button class="btn btn-primary" onClick='AddToCart(${i.id})'>
-    //                 <i class="bi bi-bag-plus"></i> Kosár
-    //             </button>
-    //         </div>
-    //     </div>
-    //     </div>
-    // </div>
-=======
     if (sort == 'price-asc') {
         products.sort((a, b) => a.price_huf - b.price_huf);
     }
@@ -116,4 +90,3 @@ function orderCards(sort = 'name-asc') {
 
 
 loadproducts();
->>>>>>> 116f391067d5580b756f309f37035da9b7f90158
