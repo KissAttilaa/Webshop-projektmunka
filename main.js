@@ -61,8 +61,22 @@ function renderCards(categorie = 'all', searchFilter = "none") {
     });
 }
 
-loadproducts();
+function orderCards(sort = 'name-asc') {
+    if (sort == 'name-asc') {
+        products.sort((a, b) => {
+            if (a.name < b.name) {
+                return -1;
+            }
+            if (a.name > b.name) {
+                return 1;
+            }
+            if (b.name === a.name) {
+                return 0;
+            }
+        });
+    }
 
+<<<<<<< HEAD
 //<div class="card">
 //<div class="image"><span class="text">This is a chair.</span></div>
 //  <span class="title">Cool Chair</span>
@@ -87,3 +101,19 @@ loadproducts();
     //     </div>
     //     </div>
     // </div>
+=======
+    if (sort == 'price-asc') {
+        products.sort((a, b) => a.price_huf - b.price_huf);
+    }
+
+    if (sort == 'price-desc') {
+        products.sort((a, b) => b.price_huf - a.price_huf);
+    }
+    
+}
+
+
+
+
+loadproducts();
+>>>>>>> 116f391067d5580b756f309f37035da9b7f90158
