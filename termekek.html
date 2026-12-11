@@ -16,6 +16,8 @@
   <header id="js-navbar"></header>
 
 
+
+
   <main>
     <section class="page-hero">
       <span class="blob b1"></span>
@@ -26,6 +28,28 @@
         <p>Válogass kabátok, cipők, pólók és kiegészítők között. Minden darab egyedi, minden darab te vagy.</p>
       </div>
     </section>
+
+<section class="controls" aria-label="Receptek szűrése">
+        <label class="search-field">
+          <span>Keresés</span>
+          <input id="search-input" type="search" placeholder="kabátok">
+        </label>
+        <label>
+          <span>Kategória</span>
+          <select id="category-select">
+            <option value="all">Minden kategória</option>
+          </select>
+        </label>
+        <label>
+          <span>Rendezés</span>
+          <select id="sort-select">
+            <option value="name-asc">Név szerint</option>
+            <option value="time-asc">Ár szerint</option>
+            <option value="time-desc">Ár szerint fordítva</option>
+          </select>
+        </label>
+      </section>
+
 
     <p id="status-message" class="status-message">Termékek betöltése...</p>
       <div id="product-list" class="product-list"></div>
@@ -40,6 +64,8 @@
       </div>
     </section>
   </main>
+
+
 
     <footer id="js-footer"></footer>
 <script src="main.js"></script>

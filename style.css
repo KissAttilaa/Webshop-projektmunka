@@ -857,3 +857,19 @@ ul { list-style: none; }
   width: 85px;
   
 }
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.5fr) minmax(155px, 1fr) minmax(180px, 1fr);
+  gap: 12px;
+  margin: 24px 0 20px;
+  padding: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+label { display: grid; gap: 7px; color: var(--muted); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+input, select, button { min-height: 42px; padding: 9px 12px; font: inherit; }
+input, select { color: var(--ink); background: #f8f6ef; border: 1px solid var(--line); border-radius: 2px; }
+input:focus, select:focus { outline: 2px solid var(--yellow); outline-offset: 1px; }
