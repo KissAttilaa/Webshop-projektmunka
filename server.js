@@ -10,6 +10,7 @@ const products = [
     "name": "Oversized Puffer Jacket",
     "brand": "Nike",
     "category": "Kabát",
+    "photo": "/nike1.png",
     "price_huf": 54990,
     "sizes": [
       36,
@@ -19,6 +20,7 @@ const products = [
       44
     ],
     "color": "Fekete"
+    
 
   },
   {
@@ -26,6 +28,7 @@ const products = [
     "name": "Therma-FIT Winter Parka",
     "brand": "Nike",
     "category": "Kabát",
+    "photo": "/nike2.png",
     "price_huf": 79990,
     "sizes": [
       36,
@@ -42,6 +45,7 @@ const products = [
     "name": "Down Puffer Jacket",
     "brand": "Moncler",
     "category": "Kabát",
+    "photo": "/moncler1.png",
     "price_huf": 389990,
     "sizes": [
       36,
@@ -58,6 +62,7 @@ const products = [
     "name": "Short Glossy Puffer",
     "brand": "Moncler",
     "category": "Kabát",
+    "photo": "/moncler2.png",
     "price_huf": 329990,
     "sizes": [
       36,
@@ -73,6 +78,7 @@ const products = [
     "name": "Expedition Parka",
     "brand": "Canada Goose",
     "category": "Kabát",
+    "photo": "/canada1.png",
     "price_huf": 549990,
     "sizes": [
       36,
@@ -89,6 +95,7 @@ const products = [
     "name": "Crofton Puffer Jacket",
     "brand": "Canada Goose",
     "category": "Kabát",
+    "photo": "/canada2.png",
     "price_huf": 429990,
     "sizes": [
       36,
@@ -104,6 +111,7 @@ const products = [
     "name": "Nuptse Style Down Jacket",
     "brand": "The North Face",
     "category": "Kabát",
+    "photo": "/northface.png",
     "price_huf": 99990,
     "sizes": [
       36,
@@ -119,6 +127,7 @@ const products = [
     "name": "Long Insulated Parka",
     "brand": "The North Face",
     "category": "Kabát",
+    "photo": "/northface2.png",
     "price_huf": 129990,
     "sizes": [
       36,
@@ -134,6 +143,7 @@ const products = [
     "name": "Wool Blend Long Coat",
     "brand": "Hugo Boss",
     "category": "Kabát",
+    "photo": "/hugo.png",
     "price_huf": 159990,
     "sizes": [
       36,
@@ -145,9 +155,10 @@ const products = [
   },
   {
     "id": 10,
-    "name": "Tailored Winter Coat",
-    "brand": "Hugo Boss",
+    "name": "Tommy Hilfiger Original",
+    "brand": "Tommy Hilfiger",
     "category": "Kabát",
+    "photo": "/tommy.png",
     "price_huf": 189990,
     "sizes": [
       36,
@@ -189,6 +200,16 @@ const server = http.createServer((request, response) => {
     "/termekek.html": { file: "termekek.html", contentType: "text/html; charset=utf-8" },
     "/logo.png": { file: "img/logo.png", contentType: "image/png; charset=utf-8" },
     "/index.html": { file: "index.html", contentType: "text/html; charset=utf-8" },
+    "/nike1.png": { file: "/img/nike1.png", contentType: "image/png; charset=utf-8" },
+    "/nike2.png": { file: "/img/nike2.png", contentType: "image/png; charset=utf-8" },
+    "/moncler1.png": { file: "/img/moncler1.png", contentType: "image/png; charset=utf-8" },
+    "/moncler2.png": { file: "/img/moncler2.png", contentType: "image/png; charset=utf-8" },
+    "/canada1.png": { file: "/img/canada1.png", contentType: "image/png; charset=utf-8" },
+    "/canada2.png": { file: "/img/canada2.png", contentType: "image/png; charset=utf-8" },
+    "/northface.png": { file: "/img/northface.png", contentType: "image/png; charset=utf-8" },
+    "/hugo.png": { file: "/img/hugo.png", contentType: "image/png; charset=utf-8" },
+    "/tommy.png": { file: "/img/tommy.png", contentType: "image/png; charset=utf-8" },
+    "/northface2.png": { file: "/img/northface2.png", contentType: "image/png; charset=utf-8" },
 
 
   }
