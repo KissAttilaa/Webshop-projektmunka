@@ -1,75 +1,93 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>STYLE.UP – Öltözz stílusosan</title>
   <meta name="description" content="STYLE.UP – modern, különleges divat és kiegészítők egy helyen.">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
-
   <header id="js-navbar"></header>
-
-
-
-
   <main>
     <section class="page-hero">
       <span class="blob b1"></span>
       <span class="blob b2"></span>
       <div class="container">
         <span class="eyebrow">Kollekció 2026</span>
-        <h1>Termékeink – <span class="grad-text">találd meg a stílusod</span></h1>
-        <p>Válogass kabátok, cipők, pólók és kiegészítők között. Minden darab egyedi, minden darab te vagy.</p>
+        <h1>
+          Termékeink –
+          <span class="grad-text">találd meg a stílusod</span>
+        </h1>
+        <p>
+          Válogass kabátok, cipők, pólók és kiegészítők között.
+          Minden darab egyedi, minden darab te vagy.
+        </p>
       </div>
     </section>
-
-<section class="controls" aria-label="Receptek szűrése">
-        <label class="search-field">
-          <span>Keresés</span>
-          <input id="search-input" type="search" placeholder="kabátok">
-        </label>
-        <label>
-          <span>Kategória</span>
-          <select id="category-select">
-            <option value="all">Minden kategória</option>
-          </select>
-        </label>
-        <label>
-          <span>Rendezés</span>
-          <select id="sort-select">
-            <option value="name-asc">Név szerint</option>
-            <option value="time-asc">Ár szerint</option>
-            <option value="time-desc">Ár szerint fordítva</option>
-          </select>
-        </label>
-      </section>
-
-
-    <p id="status-message" class="status-message">Termékek betöltése...</p>
+    <section class="controls container" aria-label="Termékek szűrése">
+      <label class="search-field">
+        <span>Keresés</span>
+        <input id="search-input" type="search" placeholder="kabátok">
+      </label>
+      <label>
+        <span>Kategória</span>
+        <select id="category-select">
+          <option value="all">Minden kategória</option>
+        </select>
+      </label>
+      <label>
+        <span>Rendezés</span>
+        <select id="sort-select">
+          <option value="name-asc">Név szerint</option>
+          <option value="price-asc">Ár szerint</option>
+          <option value="price-desc">Ár szerint fordítva</option>
+        </select>
+      </label>
+    </section>
+    <div class="container">
+      <p id="status-message" class="status-message">
+        Termékek betöltése...
+      </p>
+    </div>
+    <!-- Termékek -->
+    <section class="container section">
       <div id="products-list" class="products-list"></div>
-
+    </section>
+    <section class="container section">
+      <h2>🛒 Bevásárlókosár</h2>
+      <div id="plan-list">
+      </div>
+      <button id="clear-plan" class="btn btn-danger mt-3">
+        <i class="bi bi-trash"></i>
+        Kosár törlése
+      </button>
+    </section>
+ 
     <section class="section">
       <div class="container">
         <div class="cta-band">
           <h2>Nem találod, amit keresel?</h2>
-          <p>Írj nekünk, és segítünk megtalálni a tökéletes darabot.</p>
-          <a href="kapcsolat.html" class="btn">Kapcsolat</a>
+          <p>
+            Írj nekünk, és segítünk megtalálni a tökéletes darabot.
+          </p>
+          <a href="kapcsolat.html" class="btn">
+            Kapcsolat
+          </a>
+
         </div>
       </div>
     </section>
   </main>
+  <footer id="js-footer"></footer>
 
-
-
-    <footer id="js-footer"></footer>
-<script src="main.js"></script>
-
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
