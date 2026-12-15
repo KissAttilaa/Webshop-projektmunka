@@ -327,4 +327,5 @@ function getCategories() {
 
 }
 
+
 loadproducts();
